@@ -13,7 +13,7 @@ COPY internal ./internal
 RUN CGO_ENABLED=0 GOOS=linux GOARCH=${TARGETARCH} \
     go build -trimpath -ldflags="-s -w" -o /out/api ./api
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 RUN apk --no-cache add ca-certificates
 
